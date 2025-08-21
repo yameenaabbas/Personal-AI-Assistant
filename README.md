@@ -5,18 +5,27 @@ Milo is a Python-based personal assistant that automates everyday digital tasks.
 Features
 
 🔹 Summarize news articles with GPT-3.
+
 🔹 Generate context-aware replies for WhatsApp and Gmail.
+
 🔹 Seamless integration with WhatsApp (via Twilio API) and Gmail API.
+
 🔹 Automates repetitive communication tasks, improving productivity.
+
 
 Prerequisites
 
 🔹Python 3.x
+
 🔹OpenAI API key
+
 🔹WhatsApp API credentials (e.g., Twilio)
+
 🔹Gmail API credentials
 
+
 Installation
+
 
 1. Clone the repository:
 
@@ -43,4 +52,5 @@ Once running, Ai Assist will handle WhatsApp and Gmail messages automatically ba
 Notes
 
 🔹CSV files and sensitive credentials are excluded from this repository for security reasons.
+
 🔹Customize the configuration files to match your personal setup.
